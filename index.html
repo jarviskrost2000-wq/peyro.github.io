@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Discover useful software from our independent software studio.">
+  <title>Peyro — Useful software, thoughtfully built</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Northstar Software home">
+        <span class="brand-mark">N</span>
+        <span class="brand-copy"><strong>Northstar</strong><small>SOFTWARE</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="active" href="./">Explore</a>
+        <a href="#catalogue">All software</a>
+      </nav>
+      <a class="github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+        <span aria-hidden="true">↗</span> GitHub
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT SOFTWARE STUDIO</p>
+          <h1>Useful software.<br><span>Thoughtfully built.</span></h1>
+          <p class="hero-description">Explore practical tools designed to make everyday digital work simpler, more private and more productive.</p>
+          <a class="primary-button" href="#catalogue">Explore software <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-tile tile-back">⌘</div>
+          <div class="hero-tile tile-front"><span class="tile-symbol">✳</span><span class="tile-lines"><i></i><i></i><i></i></span></div>
+          <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">·</div>
+        </div>
+      </section>
+
+      <section class="catalogue-section" id="catalogue">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE SOFTWARE LIBRARY</p><h2>Find your next tool</h2></div>
+          <span class="result-count" id="result-count" aria-live="polite">Loading software…</span>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Search software…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <label class="filter-control">
+            <span class="sr-only">Category</span>
+            <select id="category-filter"><option value="all">All categories</option></select>
+          </label>
+          <label class="filter-control">
+            <span class="sr-only">Platform</span>
+            <select id="platform-filter"><option value="all">All platforms</option></select>
+          </label>
+          <label class="filter-control sort-control">
+            <span class="sr-only">Sort software</span>
+            <select id="sort-filter">
+              <option value="featured">Featured first</option>
+              <option value="name">Name: A to Z</option>
+              <option value="updated">Recently updated</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="catalogue-status" class="status-message" role="status">Loading the software catalogue…</div>
+        <div id="product-grid" class="product-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="empty-icon">⌕</span><h3>No software found</h3>
+          <p>Try another search term or change your filters.</p>
+          <button class="text-button" id="clear-filters">Clear search and filters</button>
+        </div>
+      </section>
+
+      <section class="about-strip">
+        <div class="about-icon">✳</div>
+        <div><p class="eyebrow">BUILT WITH PURPOSE</p><h2>Tools that respect your time.</h2><p>We focus on practical software, straightforward experiences and giving people more control over their digital tools.</p></div>
+      </section>
+    </main>
+
+    <main id="detail-view" class="detail-view" hidden></main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="./"><span class="brand-mark">N</span><span class="brand-copy"><strong>Northstar</strong><small>SOFTWARE</small></span></a>
+      <p>© <span id="year"></span> Northstar Software. Built for useful work.</p>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Open source on GitHub ↗</a>
+    </footer>
+  </div>
+
+  <template id="product-card-template">
+    <article class="product-card">
+      <div class="card-topline"><div class="app-icon"></div><span class="category-pill"></span></div>
+      <div class="card-copy"><h3></h3><p class="card-description"></p></div>
+      <div class="card-meta"><span class="platform-label"></span><span class="version-label"></span></div>
+      <a class="card-link" href="#">View application <span aria-hidden="true">→</span></a>
+    </article>
+  </template>
+</body>
+</html>

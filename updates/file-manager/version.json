@@ -1,0 +1,11 @@
+{
+  "appId": "drift",
+  "version": "0.1.1",
+  "versionCode": 1,
+  "minimumVersion": "0.1.1",
+  "releaseDate": "2026-12-12",
+  "releaseNotes": [
+    "Initial public release."
+  ],
+  "downloadUrl": "https://github.com/jarviskrost2000-wq/file_manager/releases/download/v0.1.1/app-debug.apk"
+}

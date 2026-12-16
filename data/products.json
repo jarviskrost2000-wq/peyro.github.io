@@ -1,0 +1,42 @@
+{
+  "products": [
+    {
+      "id": "drift",
+      "name": "Drift",
+      "description": "A modern, local-first Android file manager with privacy-focused tools.",
+      "longDescription": "Organize files on your Android device with a clean interface and useful everyday file-management features. This is a sample catalogue entry: replace the description and release details with the information for your published application.",
+      "category": "Utilities",
+      "platforms": [
+        "Android"
+      ],
+      "version": "0.1.1",
+      "updatedAt": "2026-12-12",
+      "icon": "assets/images/drift.png",
+      "symbol": "▤",
+      "releaseUrl": "https://github.com/USERNAME/FILE-MANAGER/releases",
+      "versionUrl": "updates/file-manager/version.json",
+      "websiteUrl": "",
+      "featured": true,
+      "tags": [
+        "files",
+        "storage",
+        "privacy",
+        "manager"
+      ],
+      "features": [
+        "Browse and organize local files",
+        "Privacy lock",
+        "Designed for Android"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Initial public release."
+          ]
+        }
+      ]
+    }
+  ]
+}
